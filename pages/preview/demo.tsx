@@ -72,7 +72,7 @@ export default function Preview() {
   const track = (action: string) => trackEvent(PREVIEW_EVENT, { client, action })
 
   return (
-    <Layout title="Kubernetic Portal preview" description="A preview of the Kubernetic Portal edition." noindex>
+    <Layout title="Kubernetic preview" description="A preview of Kubernetic." noindex>
       <div className="min-h-screen bg-slate-950 text-slate-300">
         <header className="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex items-center justify-between">
           <a href="/" className="flex items-center gap-2 text-white font-semibold">
@@ -87,7 +87,7 @@ export default function Preview() {
 
         <section className="max-w-4xl mx-auto px-4 sm:px-6 pt-12 pb-10 text-center">
           <h1 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
-            A Developer Portal for your Kubernetes fleet
+            The Kubernetes-native developer portal, for your desktop or your whole team
           </h1>
           <p className="mt-5 text-lg text-slate-400">
             Ready-made pages for each use case, fully customizable to your company's needs.
