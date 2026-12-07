@@ -1,7 +1,9 @@
 import { AppleIcon, WinIcon } from "@components/Icons"
 import Layout from "@components/layouts/Layout"
+import Logo from "@components/Logo"
 import BeforeAfter from "@components/preview/BeforeAfter"
 import PortalDemo, { type Stop } from "@components/preview/PortalDemo"
+import { BOOK_CALL_URL } from "@components/site"
 import { PREVIEW_EVENT, trackEvent } from "@utils/analytics/plausible"
 import { useEffect, useState } from "react"
 
@@ -12,9 +14,6 @@ import { useEffect, useState } from "react"
  * Kept out of search: noindex, excluded from the sitemap, and never named in
  * robots.txt, which would advertise it.
  */
-
-// The booking page: opened in a new tab, so the click is reported and the demo stays open.
-const BOOK_CALL_URL = "https://cal.com/dimitris-kapanidis-exiddk/kubernetic-5-demo"
 
 // The Desktop edition v5 installers, at an unlisted path on
 // downloads.kubernetic.com. The path is set in CI (the repository secret
@@ -75,10 +74,7 @@ export default function Preview() {
     <Layout title="Kubernetic preview" description="A preview of Kubernetic." noindex>
       <div className="min-h-screen bg-slate-950 text-slate-300">
         <header className="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex items-center justify-between">
-          <a href="/" className="flex items-center gap-2 text-white font-semibold">
-            <img src="/images/kubernetic-app.png" alt="" className="h-8 w-8 rounded-lg" />
-            Kubernetic
-          </a>
+          <Logo />
           <a href={BOOK_CALL_URL} target="_blank" rel="noopener noreferrer" onClick={() => track("book-call")}
             className="rounded-lg bg-sky-500 hover:bg-sky-400 text-white font-semibold px-4 py-2">
             Book a call
