@@ -3,7 +3,7 @@ import { useRouter } from 'next/router'
 import Head from 'next/head'
 import TwitterConvTrkr from "react-twitter-conversion-tracker";
 
-const defaultDescription = "Kubernetic is the Kubernetes-native developer portal, for your desktop or your whole team: one portal for every Kubernetes resource, on every cluster. Free and open source."
+const defaultDescription = "Kubernetic is the Kubernetes-native developer portal, for your desktop or your whole team: one portal for every Kubernetes resource, on every cluster. Open source at its core, and free on your desktop."
 
 const SITE_TITLE = "Kubernetic - The Kubernetes-native developer portal"
 const OG_IMAGE = "https://www.kubernetic.com/images/og-image.jpg"

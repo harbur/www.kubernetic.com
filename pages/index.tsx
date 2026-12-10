@@ -95,7 +95,7 @@ function Hero() {
         <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full border border-line bg-white/5 px-3.5 py-1.5 text-sm text-ink hover:border-white/25 hover:text-ink transition-colors">
           <GitHubIcon className="h-4 w-4" />
-          Kubernetic 5 is free and open source
+          Kubernetic 5 is open source at its core
           <span aria-hidden className="text-muted">→</span>
         </a>
         <h1 className="mt-8 mx-auto max-w-4xl text-4xl sm:text-6xl font-semibold tracking-tight text-ink text-balance">
