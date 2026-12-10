@@ -30,7 +30,7 @@ const STOPS: Stop[] = [
   { label: "A Page", hint: "Argo CD, as your team sees it", path: "/p/argocd" },
   { label: "A Form", hint: "Deploy a web service", path: "/create/web-service" },
   { label: "Topology", hint: "Everything in a namespace", path: "/r/prod-eu-west-1/core/v1/namespaces/_/payments?tab=topology" },
-  { label: "Studio", hint: "Build a page without code", path: "/studio/home" },
+  { label: "Studio", hint: "Edit a page visually", path: "/studio/home" },
 ]
 
 const FEATURES = [

@@ -21,7 +21,7 @@ const STOPS: Stop[] = [
   { label: "A Page", hint: "Argo CD, as your team sees it", path: "/p/argocd" },
   { label: "A Form", hint: "Deploy a web service", path: "/create/web-service" },
   { label: "Topology", hint: "Everything in a namespace", path: "/r/prod-eu-west-1/core/v1/namespaces/_/payments?tab=topology" },
-  { label: "Studio", hint: "Build a page without code", path: "/studio/home" },
+  { label: "Studio", hint: "Edit a page visually", path: "/studio/home" },
 ]
 
 const FEATURES = [
@@ -48,8 +48,8 @@ const FEATURES = [
   },
   {
     eyebrow: "Studio",
-    title: "Make it yours, without code.",
-    text: "Pages, Views and Forms are edited in the app and saved as Kubernetes resources, so they live in git like everything else.",
+    title: "Make it yours, in Studio.",
+    text: "Studio is the app's visual editor for Pages, Views and Forms. Each one it saves is a Kubernetes resource, so you can also change it with kubectl or keep it in git like everything else.",
     img: "/images/v5/studio.webp",
     alt: "Studio editing the Overview page: widgets to add on the left, the page in the middle, its settings on the right.",
   },
