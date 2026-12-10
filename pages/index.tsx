@@ -215,7 +215,7 @@ function Community() {
         <h2 className="mt-6 text-3xl sm:text-4xl font-semibold leading-tight tracking-tight text-ink">Built in the open.</h2>
         <p className="mt-4 text-lg text-pretty">
           Kubernetic's code is on GitHub. Read it, run it, open an issue when something is missing, or send a pull request.
-          {DISCORD_URL && " And come tell us what you're building on Discord."}
+          {DISCORD_URL && " And come tell us how you run your clusters on Discord."}
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer"
