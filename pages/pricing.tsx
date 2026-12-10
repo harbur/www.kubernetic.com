@@ -7,9 +7,11 @@ import React from 'react'
 function pricing() {
     return (
         <Layout title="The Kubernetes Desktop Client">
-            <HeaderSolid />
-            <PricingTable />
-            <Footer />
+            <div className="min-h-screen bg-ground text-muted antialiased">
+                <HeaderSolid />
+                <PricingTable />
+                <Footer />
+            </div>
         </Layout>
     )
 }
