@@ -6,7 +6,7 @@ import React from 'react'
 
 function pricing() {
     return (
-        <Layout title="The Kubernetes Desktop Client">
+        <Layout title="Pricing" description="The Desktop edition is free. The Portal edition is free up to 2 clusters, and Premium beyond, priced by clusters, never by users.">
             <div className="min-h-screen bg-ground text-muted antialiased">
                 <HeaderSolid />
                 <PricingTable />
