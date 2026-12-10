@@ -30,6 +30,26 @@ It is also open source. The core is Apache 2.0, on [GitHub](https://github.com/k
 
 **As you, never as an admin.** Every request reaches the cluster with your own credentials, so Kubernetes RBAC alone decides what you see and do. Kubernetic holds no credentials that act for its users.
 
+## Built to be fast
+
+A portal over every cluster is only useful if it keeps up with them. Kubernetic 5 was built so that a screen shows what is there now, at once, whether a namespace holds ten pods or thousands.
+
+**Watched, not polled.** Lists, objects and logs are kept current by Kubernetes watches, not by asking again on a timer. What you see changes when the cluster does, and nothing is fetched while nothing changes.
+
+**One connection for every stream.** A browser opens only a handful of connections per host, and a busy screen can watch dozens of lists across clusters. So every watch and every followed log of a tab travels over a single WebSocket, multiplexed, each stream running as you until it is no longer needed. Changes are applied in batches, so a burst of events, such as a rollout restarting fifty pods, renders once.
+
+**Resumable streams.** Leave a screen and its data stays cached, with how far its watches had come. Come back and it shows at once, while each watch resumes from where it stopped and replays what changed meanwhile, without listing again. Only when the cluster no longer has that history does Kubernetic list afresh. Logs work the same way: a followed log picks up after its last line.
+
+**A delayed stop.** A watch stops a couple of seconds after the last thing showing it goes, not the instant it does. A quick back-and-forth between two screens keeps the watches it needs, instead of tearing them down and starting them again.
+
+**Cached in your browser, for you alone.** What Kubernetic has fetched stays in your browser's cache and, being watched, never goes stale. A list already fetched in full serves any smaller view of the same objects, and an object you open from it shows before its own request returns. The server keeps no responses at all: what one person may see is never served to another.
+
+**Metadata, when that is all a screen needs.** Kubernetic asks each API server for the same table `kubectl get` prints and, where a screen reads nothing more, for each object's metadata alone rather than the whole object: a few times fewer bytes, listed and watched. The whole object is fetched only when you look at it, opening its menu or its page.
+
+**Secrets stay secret.** A Secret's values are read in two places only: its YAML tab, and when you edit it. Every list, table, widget and template gets its metadata alone, so the values never reach the browser by accident, and never cost the bytes.
+
+**Virtual tables.** A table renders only the rows in view, so thousands of rows scroll as smoothly as ten. A row renders again only when its own object changes, and every age on the screen counts on from one shared clock, not a timer per row.
+
 ## Two editions, one app
 
 **The Desktop edition** is the app on your machine, with your own kubeconfig: every context is a cluster, and nothing is installed in them. It is free. It runs on macOS, Windows (where it reads your WSL distro's kubeconfig too) and Linux. On macOS it replaces Kubernetic 4.x in place. The same binary also runs it in your browser: `kubernetic`, then open `http://127.0.0.1:8080`.
