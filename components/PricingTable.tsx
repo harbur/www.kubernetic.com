@@ -84,7 +84,7 @@ function Desktop() {
 function PortalFree() {
   return (
     <Tier name="Free" price="€0" note="up to 2 clusters"
-      description="To run the hub for a small team, or to try it across clusters before you buy."
+      description="To run the hub for a small team, with one more cluster beside it."
       action={<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className={BUTTON_SECONDARY}>Get it on GitHub</a>}>
       <ul>
         <Feature title="Up to 2 clusters">The hub and one more.</Feature>
@@ -148,7 +148,7 @@ function Volume() {
 /** What counts as a cluster, and what happens at the limit. */
 function Counting() {
   const rules = [
-    { title: "What counts", text: "A cluster counts once it is registered with the hub, dev and staging included, and the hub itself. One deleted within 24 hours of registering doesn't count at renewal." },
+    { title: "What counts", text: "A cluster counts once it is registered with the hub, dev and staging included, and the hub itself. One deleted within 24 hours of registering doesn't count at renewal. Each hub has its own 2 free clusters." },
     { title: "Never by surprise", text: "The hub shows how many clusters you have against your limit before you reach it. A license may go 10% over for up to 30 days, settled at renewal." },
     { title: "Checked offline", text: "The license key is verified in your cluster, never by calling us. Clusters already registered keep working if it lapses: nothing is cut off." },
   ]
