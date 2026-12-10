@@ -47,6 +47,13 @@ const FEATURES = [
     alt: "The topology of the payments namespace: its policies, certificates and their requests.",
   },
   {
+    eyebrow: "Metrics",
+    title: "What it uses now, and what it used.",
+    text: "CPU and memory as kubectl top reports them, in every table and beside every workload. History from your Prometheus, charted against requests and limits over the time range you pick. Kubernetic finds the Prometheus in your cluster, and asks it as you.",
+    img: "/images/v5/metrics.webp",
+    alt: "The payments-api Deployment's Metrics tab: CPU and memory per pod against requests and limits, CPU throttling, and network traffic over the last hour.",
+  },
+  {
     eyebrow: "Studio",
     title: "Make it yours, in Studio.",
     text: "Studio is the app's visual editor for Pages, Views and Forms. Each one it saves is a Kubernetes resource, so you can also change it with kubectl or keep it in git like everything else.",

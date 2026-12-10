@@ -26,7 +26,11 @@ It is also open source. The core is Apache 2.0, on [GitHub](https://github.com/k
 
 ![Studio editing the Overview page: widgets to add on the left, the page in the middle, its settings on the right.](/images/v5/studio.webp)
 
-**Metrics and logs.** CPU and memory from metrics-server, history from your Prometheus, and logs followed live.
+**Metrics, now and over time.** CPU and memory as `kubectl top` reports them, from metrics-server, in every table and beside every workload's name; hover one to see its share of what the pods request. History comes from your Prometheus: every workload has a Metrics tab charting CPU and memory against its requests and limits, throttling and network, over the time range you pick, and the cards on a page draw their trend behind the number. Kubernetic finds the Prometheus or Thanos in your cluster, OpenShift's included, and queries it through the API server as you, so RBAC decides what you see there too. Every chart shows the PromQL it sends, to copy.
+
+![The payments-api Deployment's Metrics tab: CPU and memory per pod against requests and limits, CPU throttling, and network traffic over the last hour.](/images/v5/metrics.webp)
+
+**Logs, followed live.** A container's logs stream as they are written, and pick up where they left off when you come back.
 
 **As you, never as an admin.** Every request reaches the cluster with your own credentials, so Kubernetes RBAC alone decides what you see and do. Kubernetic holds no credentials that act for its users.
 
