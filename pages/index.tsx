@@ -48,8 +48,8 @@ const FEATURES = [
   },
   {
     eyebrow: "Metrics",
-    title: "What it uses now, and what it used.",
-    text: "CPU and memory as kubectl top reports them, in every table and beside every workload. History from your Prometheus, charted against requests and limits over the time range you pick. Kubernetic finds the Prometheus in your cluster, and asks it as you.",
+    title: "Any metric, next to what it measures.",
+    text: "Any Prometheus query can be a chart on an object's page or a team's dashboard, written once for every object of its type. Kubernetic comes with charts for workloads, volumes and databases, and you add your own in Studio: a StatefulSet's disk usage, a queue's depth, whatever your Prometheus has.",
     img: "/images/v5/metrics.webp",
     alt: "The payments-api Deployment's Metrics tab: CPU and memory per pod against requests and limits, CPU throttling, and network traffic over the last hour.",
   },
