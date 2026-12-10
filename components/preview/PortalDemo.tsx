@@ -63,7 +63,7 @@ export default function PortalDemo({ stops, onStop, theme, lazy }: PortalDemoPro
           </button>
         ))}
       </div>
-      <div ref={box} className="h-[80vh] min-h-[560px] max-h-[860px] rounded-xl overflow-hidden border border-white/10 shadow-2xl" />
+      <div ref={box} className="h-[80vh] min-h-[560px] max-h-[860px] rounded-xl overflow-hidden border border-panel shadow-2xl" />
     </div>
   )
 }

@@ -7,10 +7,10 @@
 export const GITHUB_URL = "https://github.com/kubernetichq/kubernetic"
 
 /**
- * The Discord's permanent invite (K-274). Empty until the server exists:
- * every Discord link on the site is hidden while it is.
+ * The Discord's permanent invite (K-274). Every Discord link on the site
+ * is hidden while it is empty.
  */
-export const DISCORD_URL = ""
+export const DISCORD_URL = "https://discord.gg/rwMKFKtCv4"
 
 /** The 30-minute call: opened in a new tab, so the page stays open. */
 export const BOOK_CALL_URL = "https://cal.com/dimitris-kapanidis-exiddk/kubernetic-5-demo"

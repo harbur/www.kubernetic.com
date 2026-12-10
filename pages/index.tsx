@@ -74,7 +74,6 @@ export const Index = () => {
       <div className="bg-ground text-muted antialiased">
         <Header />
         <Hero />
-        <Demo />
         <Why />
         <Features />
         <Editions />
@@ -90,7 +89,7 @@ export default Index
 function Hero() {
   return (
     <section className="relative overflow-hidden">
-      {/* A faint indigo glow behind the screenshot: the app's accent, nothing else. */}
+      {/* A faint indigo glow behind the demo: the app's accent, nothing else. */}
       <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-[900px] bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,oklch(0.585_0.233_277.117/0.18),transparent)]" />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 pt-16 sm:pt-24 text-center">
         <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer"
@@ -112,22 +111,17 @@ function Hero() {
           </a>
         </div>
         <p className="mt-4 text-sm">The Desktop edition is free, and runs with your own kubeconfig.</p>
-        <Screenshot className="mt-16 sm:mt-20" src="/images/v5/home.webp" priority
-          alt="Kubernetic's Overview: clusters, nodes, namespaces and pods across six clusters, and the pods that need attention." />
-      </div>
-    </section>
-  )
-}
-
-function Demo() {
-  return (
-    <section id="demo" className="max-w-7xl mx-auto px-4 sm:px-6 py-24 sm:py-32 scroll-mt-16">
-      <SectionHeading eyebrow="Live demo" title="Try it in your browser.">
-        The real app, on a fake backend with six clusters. Click anything, create anything: nothing leaves the page.
-      </SectionHeading>
-      <div className="mt-12">
-        <PortalDemo stops={STOPS} theme="dark" lazy />
-        <p className="mt-3 text-sm text-center">Click inside the demo to use it. Click outside to scroll the page again.</p>
+        {/*
+          The live demo is the hero's picture: it opens on the Overview, so a
+          screenshot of it above would show the same screen twice.
+        */}
+        <div id="demo" className="mt-16 sm:mt-20 pb-24 sm:pb-32 scroll-mt-20 text-left">
+          <PortalDemo stops={STOPS} theme="dark" />
+          <p className="mt-3 text-sm text-center">
+            The real app, on a fake backend with six clusters: nothing leaves the page.
+            Click inside the demo to use it, and outside to scroll the page again.
+          </p>
+        </div>
       </div>
     </section>
   )
