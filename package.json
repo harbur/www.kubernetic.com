@@ -14,7 +14,7 @@
     "@emotion/styled": "^11.14.1",
     "@harbur/kubernetic-portal-demo": "^5.0.9",
     "@hookform/resolvers": "^7.0.0",
-    "@mdx-js/loader": "^2.0.0",
+    "@mdx-js/loader": "^3.0.0",
     "@mui/icons-material": "^5.18.0",
     "@mui/material": "^5.18.0",
     "@next/mdx": "^16.0.0",
